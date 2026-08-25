@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EF Core Assignment 01": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
